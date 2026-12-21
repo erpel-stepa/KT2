@@ -315,7 +315,7 @@ def test_full_item_lifecycle(api, authorized_user):
         "sellerID": authorized_user["id"],
         "name": f"qa_e2e_{uuid.uuid4().hex[:8]}",
         "price": 9900,
-        "statistics": {"likes": 1, "viewCount": 2, "contacts": 0},
+        "statistics": {"likes": 1, "viewCount": 2, "contacts": 1},
     }
 
     create_response = api.post(
